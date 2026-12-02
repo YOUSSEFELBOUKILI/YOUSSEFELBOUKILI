@@ -4,7 +4,7 @@
 <p align="center">
 🎓 Math-Info (MI) student at the Faculty of Science, Fez, Morocco<br>
 💻 Passionate about programming, algorithms, and problem-solving<br>
-🌱 Currently learning Python & Web Development<br>
+🌱 Currently learning java & Web Development<br>
 🚀 Building projects to sharpen my skills, one commit at a time<br>
 📫 Reach me at: youssefboukili43@gmail.com
 </p>
@@ -16,16 +16,15 @@
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ### 📚 Currently Learning
-- Data Structures & Algorithms
+- Data base & AI
 - Web Development (Front-end & Back-end)
 - Object-Oriented Programming
 
